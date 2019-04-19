@@ -1,1 +1,1 @@
- 
+ ![gamemode 4 logo](https://gm4.co/images/Gamemode4logo.svg)
