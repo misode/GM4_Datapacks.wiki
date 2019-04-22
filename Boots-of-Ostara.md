@@ -12,3 +12,13 @@ When the boots are equipped, the offhand slot acts as a settings slot for the bo
 ### Recipe
 |![recipe](https://imgur.com/qctELZg.png)|
 |---|
+
+### Compatibility
+If the player is wearing Boots of Ostara, the effects of Desire Lines will not happen. For more information on Desire Lines please see the main module page.
+
+In order for an armour stand to hold a grass block, the armour stand must have arms. The Better Armour Stands module provides a way to give an armour stand arms.
+
+## Advancements
+|Icon|Advancement|Description|Requirement|
+|---|---|---|---|
+||Green Feet|Wear the Boots of Ostara.|-|
