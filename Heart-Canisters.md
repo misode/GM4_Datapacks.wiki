@@ -12,8 +12,8 @@ A heart canister will add 2 hearts to the player's health when carried in their 
 ### Recipes
 |Item|Ingredients|Recipe ([Custom Crafter](Custom-Crafter))|
 |---|---|---|
-|Tier 1 Heart Canister|4 Obsidian<br>1 Iron Block<br>2 Diamonds<br>1 Wither Skeleton Skull<br>1 Blaze Rod|[recipe](https://i.imgur.com/Im05VKI.png)|
-|Tier 2 Heart Canister|4 End Stone<br>1 End Crystal<br>2 Diamonds<br>1 Heart Canister (Tier 1)<br>1 Nether Star|[recipe](https://i.imgur.com/CBJlaTm.png)|
+|Tier 1 Heart Canister|4 Obsidian<br>1 Iron Block<br>2 Diamonds<br>1 Wither Skeleton Skull<br>1 Blaze Rod|![recipe](https://i.imgur.com/Im05VKI.png)|
+|Tier 2 Heart Canister|4 End Stone<br>1 End Crystal<br>2 Diamonds<br>1 Heart Canister (Tier 1)<br>1 Nether Star|![recipe](https://i.imgur.com/CBJlaTm.png)|
 
 ### Advancements
 |Icon|Advancement|Description|Requirement|
