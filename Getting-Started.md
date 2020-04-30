@@ -17,8 +17,7 @@ https://git-scm.com/downloads
 
 ## Cloning the repo
 1. Navigate to the `datapacks` folder inside your Minecraft world save
-2. Open Git Bash
-
+2. Open Git Bash  
 ![image](https://user-images.githubusercontent.com/17352009/80759150-21844480-8b37-11ea-9e17-8fa59cb09588.png)
 3. Run the following commands to initialize the local repo. Replace the second URL with the one you copied in the last section.
 `git init`
