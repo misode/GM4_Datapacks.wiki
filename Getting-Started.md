@@ -19,7 +19,7 @@ https://git-scm.com/downloads
 1. Navigate to the `datapacks` folder inside your Minecraft world save
 2. Open Git Bash  
 ![image](https://user-images.githubusercontent.com/17352009/80759150-21844480-8b37-11ea-9e17-8fa59cb09588.png)
-3. Run the following commands to initialize the local repo. Replace the second URL with the one you copied in the last section.
-`git init`
-`git remote add origin https://github.com/<username>/GM4_Datapacks.git`
+3. Run the following commands to initialize the local repo. Replace the second URL with the one you copied in the last section.  
+`git init`  
+`git remote add origin https://github.com/<username>/GM4_Datapacks.git`  
 `git remote add upstream https://github.com/Gamemode4Dev/GM4_Datapacks.git`
