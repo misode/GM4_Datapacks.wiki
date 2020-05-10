@@ -23,3 +23,6 @@ https://git-scm.com/downloads
 `git init`  
 `git remote add origin https://github.com/<username>/GM4_Datapacks.git`  
 `git remote add upstream https://github.com/Gamemode4Dev/GM4_Datapacks.git`
+
+## Next Steps
+* [Creating a Module](Creating-a-Module)
