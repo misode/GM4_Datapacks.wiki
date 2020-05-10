@@ -1,5 +1,5 @@
 ## Visual Studio Code
-1. Download Visual Studio Code
+1. Download Visual Studio Code  
 https://code.visualstudio.com/
 2. Install the Datapack Helper Plus extension
 ![image](https://user-images.githubusercontent.com/17352009/80758573-1ed51f80-8b36-11ea-9d49-68c67ad0352d.png)
