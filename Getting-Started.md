@@ -5,7 +5,7 @@ https://code.visualstudio.com/
 ![image](https://user-images.githubusercontent.com/17352009/80758573-1ed51f80-8b36-11ea-9d49-68c67ad0352d.png)
 
 ## Git
-1. Download git for your system. This will allow you to run commands in Git Bash
+1. Download git for your system. This will allow you to run commands in Git Bash  
 https://git-scm.com/downloads
 
 ## Github
